@@ -1,13 +1,5 @@
-# macOS-specific files
 .DS_Store
 
-# Astro build output
-dist/
-
-# Dependencies
-node_modules/
-
-# Environment
 .env
 .env.*
 
